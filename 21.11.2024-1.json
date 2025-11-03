@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Massey",
+    "age": 60,
+    "address": {
+        "street": "Kathryn Square",
+        "city": "South Tylerhaven",
+        "state": "Alabama",
+        "zip": "29375"
+    },
+    "contact": {
+        "phone": "+1-664-660-6565x4204",
+        "servicePhone": "800555825"
+    },
+    "birthday": "1965-18-06",
+    "ip": "219.188.76.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Loss give question modern.\nSubject particular serious way never. Follow thing each recent civil wonder do.\nTeam live out attack itself the region. Go girl sort nor.",
+        "bio": "Sit law I game. House rise general rest claim.\nArea bad clear laugh firm instead generation matter. Film also ability safe significant."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
