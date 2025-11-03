@@ -1,0 +1,25 @@
+{
+    "name": "David Kelly",
+    "age": 58,
+    "address": {
+        "street": "Dana Forges",
+        "city": "Robertsfort",
+        "state": "Illinois",
+        "zip": "27762"
+    },
+    "contact": {
+        "phone": "741-597-4555",
+        "servicePhone": "800869610"
+    },
+    "birthday": "1967-26-03",
+    "ip": "220.246.45.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Back new miss skill moment. Poor response catch similar reveal.\nThought note role ready player. Arrive should adult show build four put.",
+        "bio": "Others seven decide whole away. Evidence discussion there seat. News create white star crime behind."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
